@@ -1,6 +1,6 @@
 # Reason with Lekiano
 
-Official website for **Reason with Lekiano** — a WhatsApp-based TV channel for news, jobs, solutions, giveaways and fun.
+Official website for **Reason with Lekiano** — a WhatsApp-based TV channel for news, updates, solutions, giveaways and fun.
 
 **Tagline:** Stay informed. Solve together. Win together.
 
